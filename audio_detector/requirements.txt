@@ -1,0 +1,13 @@
+# Core
+numpy>=1.24
+sounddevice>=0.4.6
+pyserial>=3.5
+
+# Default engine: YAMNet (accurate ML siren classifier).
+tensorflow>=2.15
+tensorflow_hub>=0.14
+# Optional: only needed if you enable backend event reporting (backend_enabled).
+requests>=2.28
+
+# Tip: to run WITHOUT TensorFlow (lightweight FFT engine only), skip the two
+# tensorflow lines above and run with  SIREN_ENGINE=fft
